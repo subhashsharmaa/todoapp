@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 246 248 255;
+
+  --panel: 255 255 255;     /* main container */
+  --panel2: 238 242 255;    /* sub sections inside container */
+
+  --text: 12 18 36;
+  --muted: 63 72 98;
+
+  /* IMPORTANT: border has NO alpha here (alpha is applied via Tailwind utilities) */
+  --border: 12 18 36;
+
+  --accent: 87 97 255;
+  --accent2: 105 117 255;
+
+  --danger: 239 68 68;
+  --success: 16 185 129;
+  --warn: 245 158 11;
+
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  --bg: 7 10 18;
+  --panel: 11 16 32;
+  --panel2: 14 20 42;
+
+  --text: 240 244 255;
+  --muted: 165 176 210;
+
+  /* IMPORTANT: no alpha */
+  --border: 255 255 255;
+
+  --accent: 124 131 255;
+  --accent2: 99 102 241;
+
+  --danger: 239 68 68;
+  --success: 16 185 129;
+  --warn: 245 158 11;
+
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(1100px 520px at 18% 0%, rgba(87, 97, 255, 0.16), transparent 60%),
+    radial-gradient(900px 460px at 82% 0%, rgba(105, 117, 255, 0.10), transparent 60%),
+    linear-gradient(180deg, rgb(var(--bg)) 0%, rgb(var(--bg)) 100%);
+  color: rgb(var(--text));
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(124, 131, 255, 0.32);
+}
